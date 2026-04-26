@@ -6,3 +6,11 @@ body {
 h1 {
     color: hotpink;
 }
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-item {
+    cursor: pointer;
+}

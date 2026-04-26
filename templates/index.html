@@ -1,23 +1,27 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Checklist App</title>
+    <title>CleanUp Tracker</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
-    <h1>My Checklist</h1>
+    <h1>My Cleanup Tracker</h1>
+    <p>Track your cleaning tasks and stay organized!</p>
 
-    <!-- Form to add a task -->
+    <!-- Form to add a cleaning task -->
     <form method="POST">
-        <input type="text" name="task" id="task-input" placeholder="Enter a task" required>
-        <button type="submit" id="add-task-btn">Add Task</button>
+        <input type="text" name="task" id="task-input" placeholder="Enter a cleaning task (e.g. wash dishes)" required>
+        <button type="submit" id="add-task-btn">Add Cleaning Task</button>
     </form>
 
-    <!-- Display tasks -->
+    <!-- Display cleaning tasks -->
     <ul>
         {% for task in tasks %}
-            <li>{{ task }}</li>
+            <li class="task-item">
+                <input type="checkbox" class="task-checkbox">
+                {{ task }}
+            </li>
         {% endfor %}
     </ul>
     <script src="{{ url_for('static', filename='script.js') }}"></script>

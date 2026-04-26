@@ -1,0 +1,1 @@
+CleanUp Tracker is a small Flask web application that allows users to create and manage household cleaning tasks. Users can add tasks, view their list, and interact with tasks through the web interface.

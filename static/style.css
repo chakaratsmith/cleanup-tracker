@@ -1,6 +1,6 @@
 body {
-    background-color: black;
-    color: white;
+    background-color: rgb(219, 190, 217);
+    color: rgb(35, 13, 13);
 }
 
 h1 {
@@ -8,9 +8,20 @@ h1 {
 }
 .completed {
     text-decoration: line-through;
-    color: gray;
+    opacity: 0.6;
+    color: rgb(255, 155, 155);
 }
 
 .task-item {
     cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.task-item {
+    margin: 10px 0;
+    font-size: 18px;
 }

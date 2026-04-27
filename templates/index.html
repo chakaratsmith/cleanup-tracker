@@ -18,9 +18,12 @@
     <!-- Display cleaning tasks -->
     <ul>
         {% for task in tasks %}
-            <li class="task-item">
-                <input type="checkbox" class="task-checkbox">
-                {{ task }}
+            <li class="task-item {% if task['completed'] %} completed {% endif %}">
+                <input type="checkbox" 
+                class="task-checkbox"
+                data-id="{{ task['id'] }}"
+                {% if task['completed'] %} checked {% endif %}  >
+                {{ task['task'] }}
             </li>
         {% endfor %}
     </ul>
